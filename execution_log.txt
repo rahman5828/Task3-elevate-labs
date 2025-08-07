@@ -1,0 +1,19 @@
+# Terraform Init
+terraform init
+
+# Terraform Plan
+terraform plan
+
+# Terraform Apply
+terraform apply
+
+# Container Verification
+docker ps
+http://localhost:8088 ✅ NGINX page visible
+
+# Terraform State
+terraform state list
+terraform state show docker_container.web_app
+
+# Terraform Destroy
+terraform destroy
